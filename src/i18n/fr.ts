@@ -66,6 +66,38 @@ export const fr = {
   },
   projects: [
     {
+      slug: 'minute-metier',
+      category: 'design',
+      title: 'Minute Métier',
+      client: 'Nexans',
+      year: '2023',
+      format: 'Série audiovisuelle de 14 vidéos',
+      role: 'Direction artistique, tournage, montage vidéo et motion design',
+      tags: ['Vidéo', 'Motion design', 'Marque employeur'],
+      gallery: [
+        'Un épisode : Responsable Supply Chain',
+        'L’affiche de la série',
+      ],
+      summary:
+        'Une série de 14 vidéos qui présente les métiers de Nexans, pour attirer de nouveaux talents.',
+      challenge: [
+        'Nexans souhaitait valoriser la diversité de ses métiers et faire découvrir ses différentes expertises auprès d’un public externe, notamment dans le cadre de ses actions de recrutement.',
+        'L’objectif était de donner la parole aux collaborateurs, de présenter leur quotidien professionnel et de rendre les différents métiers de l’entreprise plus accessibles et attractifs pour de futurs candidats.',
+      ],
+      solution: [
+        'J’ai participé à la création complète de cette série vidéo, en intervenant sur les différentes étapes de production, du tournage jusqu’à la réalisation finale.',
+        'J’ai également conçu une identité graphique spécifique pour le projet, permettant d’assurer une cohérence visuelle entre les 14 épisodes et de rendre la série immédiatement identifiable.',
+        'Pour dynamiser les vidéos et renforcer leur impact, j’ai développé des animations en motion design afin de rythmer les séquences, mettre en valeur les informations importantes et accompagner les prises de parole des collaborateurs.',
+        'L’ensemble du dispositif a été pensé pour proposer un format court, dynamique et facilement identifiable, adapté aux usages de la communication digitale et des réseaux sociaux.',
+      ],
+      note: '',
+      results: [
+        { value: '14', label: 'vidéos réalisées' },
+        { value: '1', label: 'identité graphique créée' },
+        { value: '2', label: 'usines visitées' },
+      ],
+    },
+    {
       slug: 'compliance-week',
       category: 'learning',
       title: 'Compliance Week 2024',
@@ -141,44 +173,6 @@ export const fr = {
       ],
     },
     {
-      slug: 'onboarding-artisans',
-      category: 'learning',
-      title: 'Onboarding Artisans',
-      client: 'CHANEL',
-      year: '2026',
-      format: 'Parcours d’intégration digital et supports pédagogiques',
-      role: 'Initiative, conception pédagogique, UX Design et réalisation',
-      tags: ['Onboarding', 'Plateforme', 'Badges'],
-      gallery: [
-        'La vidéo « Collect all the badges »',
-        'L’accueil de la plateforme',
-        'Un tutoriel des premiers pas',
-        'Les premiers pas sur la plateforme et le module vidéo',
-      ],
-      summary:
-        'Un programme d’accueil pour les nouveaux artisans, que j’ai proposé puis réalisé en autonomie.',
-      challenge: [
-        'À mon arrivée chez CHANEL, j’ai constaté qu’il n’existait pas de parcours d’accueil spécifiquement dédié aux nouveaux artisans pour leur permettre de découvrir leur environnement de formation.',
-        'L’objectif était de créer un programme d’intégration clair et accessible, leur permettant de comprendre le fonctionnement de l’écosystème Learning, de découvrir les ressources disponibles et de prendre rapidement en main la plateforme digitale.',
-      ],
-      solution: [
-        'Après avoir proposé cette initiative à mon manager, j’ai pris en charge la conception et la réalisation du programme en autonomie.',
-        'J’ai structuré le parcours autour des premières étapes essentielles à connaître pour utiliser la plateforme : création et personnalisation du profil, navigation, découverte des contenus pédagogiques et compréhension du système de badges.',
-        'Une attention particulière a été portée à la clarté des consignes et à la progression des étapes afin de faciliter la prise en main de l’outil, même pour les nouveaux utilisateurs.',
-        'Enfin, j’ai intégré une dimension de gamification au parcours : à son issue, chaque artisan obtenait un premier badge d’accueil, symbolisant son intégration dans la communauté Learning.',
-      ],
-      note: '',
-      results: [
-        { value: '18', label: 'témoignages recueillis' },
-        { value: '1er', label: 'badge d’accueil' },
-        {
-          value: '15',
-          label:
-            'pays concernés par le programme de développement des artisans',
-        },
-      ],
-    },
-    {
       slug: 'kit-chanel-25',
       category: 'learning',
       title: 'Kit CHANEL 25',
@@ -213,43 +207,6 @@ export const fr = {
         { value: '12', label: 'heures de tournage' },
         { value: '1', label: 'mois de production' },
       ],
-    },
-    {
-      slug: 'campagne-municipale',
-      category: 'design',
-      title: 'Campagne municipale – Communication print',
-      client: 'Ensemble pour Thorigny – Campagne électorale municipale',
-      year: '2026',
-      format: 'Supports de communication print et documents électoraux',
-      role: 'Direction artistique, design graphique et production des supports',
-      tags: ['Print', 'Communication', 'Freelance'],
-      gallery: [
-        'L’affiche de campagne',
-        'Le tract des 35 actions, avec la carte de la ville',
-        'La circulaire du premier tour',
-        'La circulaire du second tour',
-        'Le bulletin de vote',
-      ],
-      summary:
-        'Les supports print d’une liste aux élections municipales et communautaires de mars 2026 : affiche, tracts, circulaires et bulletin de vote.',
-      challenge: [
-        'Dans le cadre d’une campagne électorale municipale, le client avait besoin de supports de communication visuelle permettant de présenter son projet et de renforcer sa visibilité auprès des habitants.',
-        'L’enjeu était de développer une communication cohérente et facilement identifiable, capable de transmettre les messages de la campagne tout en respectant les contraintes propres aux différents formats de diffusion.',
-        'Les supports devaient notamment répondre aux exigences de la communication électorale officielle, avec une attention particulière portée à leur lisibilité et à leur mise en page.',
-      ],
-      solution: [
-        'J’ai accompagné le projet sur la conception graphique et la réalisation de plusieurs supports de communication print, en assurant leur cohérence visuelle sur l’ensemble de la campagne.',
-        'Mes missions ont notamment consisté à :',
-        [
-          'La conception d’affiche : création de l’affiche officielle de campagne destinée à être affichée sur les panneaux électoraux municipaux.',
-          'Les supports de communication : réalisation de différents visuels print destinés à accompagner la diffusion des messages de campagne.',
-          'Le bulletin de vote : conception et mise en page du bulletin utilisé pour le second tour des élections municipales.',
-          'La préparation des fichiers : adaptation des créations aux différents formats et contraintes techniques d’impression.',
-        ],
-        'Ce projet m’a permis de travailler sur des supports à forte visibilité, avec des enjeux de lisibilité, de cohérence graphique et de respect des contraintes de production propres à la communication électorale.',
-      ],
-      note: '',
-      results: [{ value: '5', label: 'supports print réalisés' }],
     },
     {
       slug: 'ico',
@@ -295,38 +252,6 @@ export const fr = {
       ],
     },
     {
-      slug: 'minute-metier',
-      category: 'design',
-      title: 'Minute Métier',
-      client: 'Nexans',
-      year: '2023',
-      format: 'Série audiovisuelle de 14 vidéos',
-      role: 'Direction artistique, tournage, montage vidéo et motion design',
-      tags: ['Vidéo', 'Motion design', 'Marque employeur'],
-      gallery: [
-        'Un épisode : Responsable Supply Chain',
-        'L’affiche de la série',
-      ],
-      summary:
-        'Une série de 14 vidéos qui présente les métiers de Nexans, pour attirer de nouveaux talents.',
-      challenge: [
-        'Nexans souhaitait valoriser la diversité de ses métiers et faire découvrir ses différentes expertises auprès d’un public externe, notamment dans le cadre de ses actions de recrutement.',
-        'L’objectif était de donner la parole aux collaborateurs, de présenter leur quotidien professionnel et de rendre les différents métiers de l’entreprise plus accessibles et attractifs pour de futurs candidats.',
-      ],
-      solution: [
-        'J’ai participé à la création complète de cette série vidéo, en intervenant sur les différentes étapes de production, du tournage jusqu’à la réalisation finale.',
-        'J’ai également conçu une identité graphique spécifique pour le projet, permettant d’assurer une cohérence visuelle entre les 14 épisodes et de rendre la série immédiatement identifiable.',
-        'Pour dynamiser les vidéos et renforcer leur impact, j’ai développé des animations en motion design afin de rythmer les séquences, mettre en valeur les informations importantes et accompagner les prises de parole des collaborateurs.',
-        'L’ensemble du dispositif a été pensé pour proposer un format court, dynamique et facilement identifiable, adapté aux usages de la communication digitale et des réseaux sociaux.',
-      ],
-      note: '',
-      results: [
-        { value: '14', label: 'vidéos réalisées' },
-        { value: '1', label: 'identité graphique créée' },
-        { value: '2', label: 'usines visitées' },
-      ],
-    },
-    {
       slug: 'nymphe-essentials',
       category: 'design',
       title: 'Nymphe Essentials',
@@ -367,6 +292,80 @@ export const fr = {
       results: [
         { value: '23', label: 'supports et livrables réalisés' },
         { value: '4', label: 'réunions organisées avec le client' },
+      ],
+    },
+    {
+      slug: 'campagne-municipale',
+      category: 'design',
+      title: 'Campagne municipale – Communication print',
+      client: 'Ensemble pour Thorigny – Campagne électorale municipale',
+      year: '2026',
+      format: 'Supports de communication print et documents électoraux',
+      role: 'Direction artistique, design graphique et production des supports',
+      tags: ['Print', 'Communication', 'Freelance'],
+      gallery: [
+        'L’affiche de campagne',
+        'Le tract des 35 actions, avec la carte de la ville',
+        'La circulaire du premier tour',
+        'La circulaire du second tour',
+        'Le bulletin de vote',
+      ],
+      summary:
+        'Les supports print d’une liste aux élections municipales et communautaires de mars 2026 : affiche, tracts, circulaires et bulletin de vote.',
+      challenge: [
+        'Dans le cadre d’une campagne électorale municipale, le client avait besoin de supports de communication visuelle permettant de présenter son projet et de renforcer sa visibilité auprès des habitants.',
+        'L’enjeu était de développer une communication cohérente et facilement identifiable, capable de transmettre les messages de la campagne tout en respectant les contraintes propres aux différents formats de diffusion.',
+        'Les supports devaient notamment répondre aux exigences de la communication électorale officielle, avec une attention particulière portée à leur lisibilité et à leur mise en page.',
+      ],
+      solution: [
+        'J’ai accompagné le projet sur la conception graphique et la réalisation de plusieurs supports de communication print, en assurant leur cohérence visuelle sur l’ensemble de la campagne.',
+        'Mes missions ont notamment consisté à :',
+        [
+          'La conception d’affiche : création de l’affiche officielle de campagne destinée à être affichée sur les panneaux électoraux municipaux.',
+          'Les supports de communication : réalisation de différents visuels print destinés à accompagner la diffusion des messages de campagne.',
+          'Le bulletin de vote : conception et mise en page du bulletin utilisé pour le second tour des élections municipales.',
+          'La préparation des fichiers : adaptation des créations aux différents formats et contraintes techniques d’impression.',
+        ],
+        'Ce projet m’a permis de travailler sur des supports à forte visibilité, avec des enjeux de lisibilité, de cohérence graphique et de respect des contraintes de production propres à la communication électorale.',
+      ],
+      note: '',
+      results: [{ value: '5', label: 'supports print réalisés' }],
+    },
+    {
+      slug: 'onboarding-artisans',
+      category: 'learning',
+      title: 'Onboarding Artisans',
+      client: 'CHANEL',
+      year: '2026',
+      format: 'Parcours d’intégration digital et supports pédagogiques',
+      role: 'Initiative, conception pédagogique, UX Design et réalisation',
+      tags: ['Onboarding', 'Plateforme', 'Badges'],
+      gallery: [
+        'L’accueil de la plateforme et la vidéo « Collect all the badges »',
+        'Un tutoriel des premiers pas',
+        'Les premiers pas sur la plateforme et le module vidéo',
+      ],
+      summary:
+        'Un programme d’accueil pour les nouveaux artisans, que j’ai proposé puis réalisé en autonomie.',
+      challenge: [
+        'À mon arrivée chez CHANEL, j’ai constaté qu’il n’existait pas de parcours d’accueil spécifiquement dédié aux nouveaux artisans pour leur permettre de découvrir leur environnement de formation.',
+        'L’objectif était de créer un programme d’intégration clair et accessible, leur permettant de comprendre le fonctionnement de l’écosystème Learning, de découvrir les ressources disponibles et de prendre rapidement en main la plateforme digitale.',
+      ],
+      solution: [
+        'Après avoir proposé cette initiative à mon manager, j’ai pris en charge la conception et la réalisation du programme en autonomie.',
+        'J’ai structuré le parcours autour des premières étapes essentielles à connaître pour utiliser la plateforme : création et personnalisation du profil, navigation, découverte des contenus pédagogiques et compréhension du système de badges.',
+        'Une attention particulière a été portée à la clarté des consignes et à la progression des étapes afin de faciliter la prise en main de l’outil, même pour les nouveaux utilisateurs.',
+        'Enfin, j’ai intégré une dimension de gamification au parcours : à son issue, chaque artisan obtenait un premier badge d’accueil, symbolisant son intégration dans la communauté Learning.',
+      ],
+      note: '',
+      results: [
+        { value: '18', label: 'témoignages recueillis' },
+        { value: '1er', label: 'badge d’accueil' },
+        {
+          value: '15',
+          label:
+            'pays concernés par le programme de développement des artisans',
+        },
       ],
     },
   ],
