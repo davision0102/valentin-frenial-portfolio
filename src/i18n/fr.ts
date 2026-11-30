@@ -381,14 +381,34 @@ export const fr = {
   aboutPage: {
     title: 'Moi, c’est Valentin.',
     photosAlt: 'Quelques photos de moi',
-    // Provisoire : à remplacer par les vraies réponses de Valentin.
-    facts: [
-      { label: 'Plat préféré', value: 'À compléter' },
-      { label: 'Ville de cœur', value: 'À compléter' },
-      { label: 'En boucle', value: 'À compléter' },
-      { label: 'Le week-end', value: 'À compléter' },
-      { label: 'Outil fétiche', value: 'À compléter' },
-      { label: 'Pays rêvé', value: 'À compléter' },
+    // Les 5 photos perso, dans l'ordre : titre et texte affichés au survol,
+    // et une description de la photo pour les lecteurs d'écran.
+    photos: [
+      {
+        title: 'En boucle',
+        text: 'Le sport fait partie de mon quotidien : course à pied, football, triathlon, musculation, tennis… J’aime varier les disciplines, me fixer de nouveaux objectifs et surtout être toujours en mouvement.',
+        alt: 'Valentin, dossard au torse, devant l’Arc de Triomphe après une course',
+      },
+      {
+        title: 'Ailleurs',
+        text: 'J’adore partir à l’aventure et découvrir des paysages, des cultures et des histoires différentes. Du froid islandais aux rives du Nil en Égypte, en passant par les traces de la civilisation maya au Mexique, chaque destination est une nouvelle occasion de m’émerveiller.',
+        alt: 'Une aurore boréale verte dans le ciel islandais',
+      },
+      {
+        title: 'Entre les lignes',
+        text: 'Je dévore particulièrement les polars et les thrillers français. J’adore plonger dans des intrigues captivantes et essayer de résoudre les mystères avant la dernière page. Parmi mes auteurs favoris : Franck Thilliez, Bernard Minier ou encore Joël Dicker.',
+        alt: 'Trois romans : Norferville de Franck Thilliez, Les Guerriers de l’hiver d’Olivier Norek et L’Énigme de la chambre 622 de Joël Dicker',
+      },
+      {
+        title: 'L’œil curieux',
+        text: 'Je suis curieux de toutes les formes d’art et de culture. Musées, expositions, photographie, design ou architecture… J’aime découvrir de nouveaux univers, observer les détails et nourrir ma curiosité au fil de mes visites.',
+        alt: 'Un tableau fait de fleurs, posé sur un chevalet au milieu d’un jardin',
+      },
+      {
+        title: 'Toujours Paris',
+        text: 'Paris est ma ville depuis toujours, mais je ne me lasse jamais de la redécouvrir. J’aime me perdre dans ses rues, explorer de nouvelles adresses, dénicher des lieux insolites et redécouvrir ses quartiers sous un autre angle.',
+        alt: 'La pyramide du Louvre sous un ciel de coucher de soleil',
+      },
     ],
   },
   carousel: {
