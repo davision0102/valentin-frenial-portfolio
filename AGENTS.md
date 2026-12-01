@@ -15,7 +15,7 @@ Explique simplement ce que tu fais, sans jargon, et vérifie le rendu dans le na
 
 ## Stack
 
-React 19 + TypeScript, Vite, Tailwind CSS 4 (thème dans `src/index.css`), TanStack Router (une page = un fichier dans `src/routes/`), Vitest.
+React 19 + TypeScript, Vite, Tailwind CSS 4 (thème dans `src/index.css`), TanStack Router (une page = un fichier dans `src/routes/`), Vitest. Publié sur GitHub Pages à chaque fusion dans `main`, à l'adresse https://valenteint.fr (domaine OVH, déclaré dans `public/CNAME`).
 
 ## Où sont les choses
 
