@@ -20,45 +20,21 @@ export type ProjectMedia = {
 
 export const projectMedia: ProjectMedia[] = [
   {
-    slug: 'minute-metier',
+    slug: 'onboarding-artisans',
     images: [
-      { file: 'minute-metier-2.jpg', fit: 'cover' },
-      { file: 'minute-metier-1.jpg', fit: 'contain' },
-    ],
-    link: 'https://www.linkedin.com/posts/nexans_la-minute-m%C3%A9tier-by-nexans-activity-7028297822806401024-kRv1',
-  },
-  {
-    slug: 'compliance-week',
-    images: [
-      { file: 'compliance-week-1.png', fit: 'contain' },
-      { file: 'compliance-week-2.png', fit: 'contain' },
+      { file: 'onboarding-artisans-2.jpg', fit: 'contain' },
+      { file: 'onboarding-artisans-3.jpg', fit: 'contain' },
+      { file: 'onboarding-artisans-4.jpg', fit: 'contain' },
     ],
   },
   {
-    slug: 'climate-training',
+    slug: 'campagne-municipale',
     images: [
-      { file: 'climate-training-1.png', fit: 'cover' },
-      { file: 'climate-training-2.png', fit: 'contain' },
-      { file: 'climate-training-3.png', fit: 'cover' },
-      { file: 'climate-training-4.png', fit: 'cover' },
-      { file: 'climate-training-5.png', fit: 'cover' },
-      { file: 'climate-training-6.png', fit: 'cover' },
-    ],
-  },
-  {
-    slug: 'kit-chanel-25',
-    images: [{ file: 'kit-chanel-25-1.jpg', fit: 'contain' }],
-  },
-  {
-    slug: 'ico',
-    images: [
-      { file: 'ico-1.jpg', fit: 'contain' },
-      { file: 'ico-2.jpg', fit: 'contain' },
-      { file: 'ico-3.jpg', fit: 'contain' },
-      { file: 'ico-4.jpg', fit: 'contain' },
-      { file: 'ico-5.jpg', fit: 'contain' },
-      { file: 'ico-6.jpg', fit: 'contain' },
-      { file: 'ico-7.jpg', fit: 'contain' },
+      { file: 'campagne-municipale-1.jpg', fit: 'contain' },
+      { file: 'campagne-municipale-2.jpg', fit: 'contain' },
+      { file: 'campagne-municipale-3.jpg', fit: 'contain' },
+      { file: 'campagne-municipale-4.jpg', fit: 'contain' },
+      { file: 'campagne-municipale-5.jpg', fit: 'contain' },
     ],
   },
   {
@@ -73,22 +49,46 @@ export const projectMedia: ProjectMedia[] = [
     ],
   },
   {
-    slug: 'campagne-municipale',
+    slug: 'ico',
     images: [
-      { file: 'campagne-municipale-1.jpg', fit: 'contain' },
-      { file: 'campagne-municipale-2.jpg', fit: 'contain' },
-      { file: 'campagne-municipale-3.jpg', fit: 'contain' },
-      { file: 'campagne-municipale-4.jpg', fit: 'contain' },
-      { file: 'campagne-municipale-5.jpg', fit: 'contain' },
+      { file: 'ico-1.jpg', fit: 'contain' },
+      { file: 'ico-2.jpg', fit: 'contain' },
+      { file: 'ico-3.jpg', fit: 'contain' },
+      { file: 'ico-4.jpg', fit: 'contain' },
+      { file: 'ico-5.jpg', fit: 'contain' },
+      { file: 'ico-6.jpg', fit: 'contain' },
+      { file: 'ico-7.jpg', fit: 'contain' },
     ],
   },
   {
-    slug: 'onboarding-artisans',
+    slug: 'kit-chanel-25',
+    images: [{ file: 'kit-chanel-25-1.jpg', fit: 'contain' }],
+  },
+  {
+    slug: 'climate-training',
     images: [
-      { file: 'onboarding-artisans-2.jpg', fit: 'contain' },
-      { file: 'onboarding-artisans-3.jpg', fit: 'contain' },
-      { file: 'onboarding-artisans-4.jpg', fit: 'contain' },
+      { file: 'climate-training-1.png', fit: 'cover' },
+      { file: 'climate-training-2.png', fit: 'contain' },
+      { file: 'climate-training-3.png', fit: 'cover' },
+      { file: 'climate-training-4.png', fit: 'cover' },
+      { file: 'climate-training-5.png', fit: 'cover' },
+      { file: 'climate-training-6.png', fit: 'cover' },
     ],
+  },
+  {
+    slug: 'compliance-week',
+    images: [
+      { file: 'compliance-week-1.png', fit: 'contain' },
+      { file: 'compliance-week-2.png', fit: 'contain' },
+    ],
+  },
+  {
+    slug: 'minute-metier',
+    images: [
+      { file: 'minute-metier-2.jpg', fit: 'cover' },
+      { file: 'minute-metier-1.jpg', fit: 'contain' },
+    ],
+    link: 'https://www.linkedin.com/posts/nexans_la-minute-m%C3%A9tier-by-nexans-activity-7028297822806401024-kRv1',
   },
 ]
 
