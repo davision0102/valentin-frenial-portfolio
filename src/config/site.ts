@@ -11,7 +11,7 @@ export const site = {
    * collectent les adresses pour le spam.
    */
   emailParts: ['valentin.frenial', 'hotmail.fr'] as const,
-  linkedinUrl: 'https://www.linkedin.com/in/valentinfrenial/',
+  linkedinUrl: 'https://www.linkedin.com/in/valentin-frenial-817a50207/',
   /** Initiales affichées dans le logo. */
   get initials() {
     return this.name
