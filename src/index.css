@@ -107,6 +107,23 @@
   body {
     @apply bg-background text-foreground;
   }
+  /* Téléphone : pas de flash gris au toucher, pas de texte grossi en paysage ;
+     la barre de navigation collante ne cache pas l'élément atteint au clavier. */
+  html {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 5rem;
+  }
+  /* Boutons et liens : réponse immédiate au doigt, et un appui long ne
+     sélectionne pas leur texte. */
+  a,
+  button {
+    touch-action: manipulation;
+  }
+  button {
+    -webkit-user-select: none;
+    user-select: none;
+  }
   h1,
   h2,
   h3,

@@ -13,7 +13,7 @@ type ButtonVariant = 'solid' | 'outline'
 type ButtonSize = 'md' | 'sm'
 
 const base =
-  'group inline-flex shrink-0 items-center justify-center gap-2 rounded-full font-medium whitespace-nowrap transition-[background-color,border-color,color,scale] duration-200 active:scale-[0.97] disabled:pointer-events-none disabled:opacity-35'
+  'group inline-flex shrink-0 items-center justify-center gap-2 rounded-full font-medium whitespace-nowrap transition-[background-color,border-color,color,scale] duration-150 active:scale-[0.97] disabled:pointer-events-none disabled:opacity-35'
 
 const variants: Record<ButtonVariant, string> = {
   solid: 'bg-foreground text-background hover:bg-foreground/85',

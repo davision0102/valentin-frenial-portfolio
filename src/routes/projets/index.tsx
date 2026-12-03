@@ -169,7 +169,7 @@ function ProjectsPage() {
                   </span>
                   <ArrowRight
                     className={cn(
-                      'size-5 shrink-0 text-muted-foreground opacity-0 transition-all duration-300',
+                      'size-5 shrink-0 text-muted-foreground opacity-0 transition-[opacity,translate,color] duration-300',
                       isActive && 'translate-x-1 text-foreground opacity-100',
                     )}
                   />

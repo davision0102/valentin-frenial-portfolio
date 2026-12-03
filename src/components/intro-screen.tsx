@@ -36,7 +36,11 @@ export function IntroScreen() {
 
   useEffect(() => {
     if (!visible) return
-    sessionStorage.setItem(STORAGE_KEY, '1')
+    try {
+      sessionStorage.setItem(STORAGE_KEY, '1')
+    } catch {
+      // stockage indisponible : l'intro ne sera simplement pas mémorisée
+    }
     const root = document.documentElement
     root.style.overflow = 'hidden'
 
@@ -125,6 +129,12 @@ export function IntroScreen() {
 
 function shouldPlay() {
   if (typeof window === 'undefined') return false
-  if (sessionStorage.getItem(STORAGE_KEY)) return false
-  return !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+    return false
+  try {
+    return !sessionStorage.getItem(STORAGE_KEY)
+  } catch {
+    // Stockage bloqué (certains modes privés) : on passe l'intro.
+    return false
+  }
 }

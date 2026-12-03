@@ -7,6 +7,7 @@ export const fr = {
     available: 'Disponible',
     openMenu: 'Ouvrir le menu',
     closeMenu: 'Fermer le menu',
+    skipToContent: 'Aller au contenu',
   },
   footer: {
     title: 'Faisons une formation qui marque les esprits.',

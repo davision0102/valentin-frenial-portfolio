@@ -96,6 +96,9 @@ function Hero() {
             <img
               src={`${import.meta.env.BASE_URL}valentin-hero.webp`}
               alt={h.photoAlt}
+              width={944}
+              height={1088}
+              fetchPriority="high"
               className="size-full object-cover"
             />
           </div>
