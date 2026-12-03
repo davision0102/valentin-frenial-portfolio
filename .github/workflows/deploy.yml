@@ -27,11 +27,9 @@ jobs:
           cache: npm
       - run: npm ci
       # Le site est servi à la racine de son domaine (valenteint.fr) : pas de
-      # sous-dossier, donc pas de BASE_PATH.
+      # sous-dossier, donc pas de BASE_PATH. Le build écrit aussi une page par
+      # adresse, sitemap.xml et 404.html (scripts/pages.mjs).
       - run: npm run build
-      # Les pages sont gérées par le routeur côté navigateur : on sert index.html
-      # pour toute adresse inconnue afin que /ui ou un lien partagé fonctionne.
-      - run: cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist

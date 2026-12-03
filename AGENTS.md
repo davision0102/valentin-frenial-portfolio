@@ -15,7 +15,7 @@ Explique simplement ce que tu fais, sans jargon, et vérifie le rendu dans le na
 
 ## Stack
 
-React 19 + TypeScript, Vite, Tailwind CSS 4 (thème dans `src/index.css`), TanStack Router (une page = un fichier dans `src/routes/`), Vitest. Publié sur GitHub Pages à chaque fusion dans `main`, à l'adresse https://valenteint.fr (domaine OVH, déclaré dans `public/CNAME`).
+React 19 + TypeScript, Vite, Tailwind CSS 4 (thème dans `src/index.css`), TanStack Router (une page = un fichier dans `src/routes/`), Vitest. Publié sur GitHub Pages à chaque fusion dans `main`, à l'adresse https://valenteint.fr (domaine OVH, déclaré dans `public/CNAME`). Après le build, `scripts/pages.mjs` écrit une page HTML par adresse (pour que GitHub Pages réponde 200), `sitemap.xml` et `404.html` : un nouveau projet y est pris en compte tout seul.
 
 ## Où sont les choses
 
