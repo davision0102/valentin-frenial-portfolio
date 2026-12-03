@@ -58,7 +58,7 @@ function AboutPage() {
         aria-label={a.photosAlt}
         onPointerEnter={align}
         onFocus={align}
-        className="mt-24 hidden justify-center gap-4 pb-4 xl:flex"
+        className="mt-24 hidden justify-center gap-4 pb-4 lg:flex"
       >
         {photos.map((file, i) => (
           <li
@@ -82,15 +82,13 @@ function AboutPage() {
               <img
                 src={imageUrl(file)}
                 alt={a.photos[i].alt}
-                loading="lazy"
-                decoding="async"
-                className="aspect-[3/4] w-full object-cover"
+                className="aspect-[2/3] w-full object-cover"
               />
               {/* La légende n'apparaît que sur la photo survolée, par-dessus,
                   sur un voile bleu nuit. */}
-              <figcaption className="absolute inset-0 flex flex-col justify-end bg-foreground/85 p-4 text-background opacity-0 transition-opacity duration-300 group-hover/carte:opacity-100 group-focus-visible/carte:opacity-100">
+              <figcaption className="absolute inset-0 flex flex-col justify-end bg-foreground/85 p-3 text-background opacity-0 transition-opacity duration-300 group-hover/carte:opacity-100 group-focus-visible/carte:opacity-100 xl:p-4">
                 <span className="font-semibold">{a.photos[i].title}</span>
-                <span className="mt-2 text-xs leading-relaxed text-background/80">
+                <span className="mt-1.5 text-[0.6875rem] leading-snug text-background/80 xl:mt-2 xl:text-xs xl:leading-relaxed">
                   {a.photos[i].text}
                 </span>
               </figcaption>
@@ -99,17 +97,14 @@ function AboutPage() {
         ))}
       </ul>
 
-      {/* Téléphone, tablette et petit ordinateur : les photos en carrousel qu'on fait glisser
+      {/* Téléphone et tablette : les photos en carrousel qu'on fait glisser
           au doigt, d'un bord à l'autre de l'écran, légendes visibles. */}
       <ul
         aria-label={a.photosAlt}
-        className="-mx-5 mt-16 flex snap-x snap-mandatory scroll-px-5 [scrollbar-width:none] gap-4 overflow-x-auto px-5 pb-2 sm:-mx-8 sm:scroll-px-8 sm:px-8 lg:-mx-16 lg:scroll-px-16 lg:px-16 xl:hidden [&::-webkit-scrollbar]:hidden"
+        className="-mx-5 mt-16 flex snap-x snap-mandatory scroll-px-5 [scrollbar-width:none] gap-4 overflow-x-auto px-5 pb-2 sm:-mx-8 sm:scroll-px-8 sm:px-8 lg:hidden [&::-webkit-scrollbar]:hidden"
       >
         {photos.map((file, i) => (
-          <li
-            key={file}
-            className="w-[72%] shrink-0 snap-start sm:w-[40%] lg:w-[28%]"
-          >
+          <li key={file} className="w-[72%] shrink-0 snap-start sm:w-[40%]">
             <img
               src={imageUrl(file)}
               alt={a.photos[i].alt}
