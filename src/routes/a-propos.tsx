@@ -46,6 +46,8 @@ function AboutPage() {
         <img
           src={`${import.meta.env.BASE_URL}valentin.png`}
           alt={t.home.hero.photoAlt}
+          width={144}
+          height={144}
           className="size-28 rounded-full sm:size-36"
         />
         <h1 className={`${displayTitle} mt-10`}>{a.title}</h1>
@@ -71,7 +73,7 @@ function AboutPage() {
               } as React.CSSProperties
             }
             className={cn(
-              'group/carte w-[min(15rem,calc((100%-4rem)/5))] shrink-0 transition-transform duration-500 ease-out focus-visible:outline-none motion-reduce:transition-none',
+              'group/carte w-[min(15rem,calc((100%-4rem)/5))] shrink-0 transition-transform duration-500 ease-[cubic-bezier(0.77,0,0.175,1)] focus-visible:outline-none motion-reduce:transition-none',
               !aligned &&
                 '[transform:translateX(var(--decalage))_rotate(var(--angle))]',
             )}
@@ -80,6 +82,8 @@ function AboutPage() {
               <img
                 src={imageUrl(file)}
                 alt={a.photos[i].alt}
+                loading="lazy"
+                decoding="async"
                 className="aspect-[3/4] w-full object-cover"
               />
               {/* La légende n'apparaît que sur la photo survolée, par-dessus,
@@ -109,6 +113,8 @@ function AboutPage() {
             <img
               src={imageUrl(file)}
               alt={a.photos[i].alt}
+              loading="lazy"
+              decoding="async"
               className="aspect-[3/4] w-full rounded-2xl object-cover"
             />
             <p className="mt-3 font-semibold">{a.photos[i].title}</p>

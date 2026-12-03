@@ -96,6 +96,9 @@ function Hero() {
             <img
               src={`${import.meta.env.BASE_URL}valentin-hero.webp`}
               alt={h.photoAlt}
+              width={944}
+              height={1088}
+              fetchPriority="high"
               className="size-full object-cover"
             />
           </div>
@@ -210,7 +213,7 @@ function ProjectsMarquee() {
 
   return (
     <div className="group/defile mt-10 overflow-hidden sm:mt-12">
-      <div className="flex w-max animate-[marquee_60s_linear_infinite] group-hover/defile:[animation-play-state:paused] motion-reduce:animate-none">
+      <div className="flex w-max animate-[marquee_60s_linear_infinite] group-focus-within/defile:[animation-play-state:paused] group-hover/defile:[animation-play-state:paused] motion-reduce:animate-none">
         {[0, 1].map((copy) => (
           <ul
             key={copy}

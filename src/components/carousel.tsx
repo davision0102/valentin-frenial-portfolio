@@ -143,7 +143,7 @@ export function Carousel({
                 aria-label={t.carousel.goTo(i + 1)}
                 aria-current={i === active}
                 className={cn(
-                  'h-2 rounded-full transition-all duration-300',
+                  'h-2 rounded-full transition-[width,background-color] duration-300',
                   i === active
                     ? 'w-6 bg-brand'
                     : 'w-2 bg-border hover:bg-muted-foreground/50',
