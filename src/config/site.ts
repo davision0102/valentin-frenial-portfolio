@@ -12,6 +12,8 @@ export const site = {
    */
   emailParts: ['valentin.frenial', 'hotmail.fr'] as const,
   linkedinUrl: 'https://www.linkedin.com/in/valentin-frenial-817a50207/',
+  /** Mesure d'audience, chargée seulement si le visiteur accepte. */
+  contentsquareUrl: 'https://t.contentsquare.net/uxa/4d9c13ceee18a.js',
 } as const
 
 /** Ouvre la messagerie du visiteur vers Valentin, avec un objet et un message. */
