@@ -1,5 +1,6 @@
 import { createRootRoute, Outlet } from '@tanstack/react-router'
 import { NotFound } from '@/components/not-found'
+import { ConsentBanner } from '@/components/consent-banner'
 import { CursorDot } from '@/components/cursor-dot'
 import { IntroScreen } from '@/components/intro-screen'
 import { SiteFooter } from '@/components/site-footer'
@@ -31,6 +32,7 @@ function RootLayout() {
 
       <SiteFooter />
       <CursorDot />
+      <ConsentBanner />
       <IntroScreen />
     </div>
   )

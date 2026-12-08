@@ -3,6 +3,7 @@ import { ArrowDown, ArrowUpRight, Mail } from 'lucide-react'
 import { openEmail, site } from '@/config/site'
 import { useI18n } from '@/i18n/context'
 import { contactId } from '@/lib/contact'
+import { resetConsent } from '@/lib/consent'
 import { button, displayTitle } from '@/lib/ui'
 
 /**
@@ -62,6 +63,13 @@ export function SiteFooter() {
           <p>
             © {new Date().getFullYear()} {site.name}. {f.rights}
           </p>
+          <button
+            type="button"
+            onClick={resetConsent}
+            className="underline-offset-4 transition-colors hover:text-foreground hover:underline"
+          >
+            {t.consent.manage}
+          </button>
         </div>
       </div>
     </footer>

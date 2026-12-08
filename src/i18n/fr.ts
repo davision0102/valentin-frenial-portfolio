@@ -9,6 +9,13 @@ export const fr = {
     closeMenu: 'Fermer le menu',
     skipToContent: 'Aller au contenu',
   },
+  consent: {
+    label: 'Mesure d’audience',
+    text: 'J’utilise Contentsquare pour mesurer l’audience du site et comprendre comment il est parcouru. Vous pouvez accepter ou refuser, et changer d’avis à tout moment en bas de page.',
+    accept: 'Accepter',
+    refuse: 'Refuser',
+    manage: 'Gérer les cookies',
+  },
   footer: {
     title: 'Faisons une formation qui marque les esprits.',
     now: (date: string, time: string) =>
